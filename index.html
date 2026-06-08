@@ -1,0 +1,2402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>GoDental Multispeciality Health & Aesthetic Clinic | Gurugram</title>
+  <meta name="description" content="GoDental Multispeciality Clinic in Gurugram. Expert skin care, aesthetic, and health treatments. 68+ Google reviews with 4.3 stars. Book your consultation today.">
+  <meta name="keywords" content="Skin Care Gurugram, Aesthetic Clinic Sector 86, Dermatology Gurugram, GoDental Clinic, Ss Omnia Clinic, Health and Aesthetic Clinic Gurugram">
+  <meta name="author" content="GoDental Multispeciality Clinic">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://godental-aesthetic.in/">
+  <meta property="og:title" content="GoDental Multispeciality Health & Aesthetic Clinic | Gurugram">
+  <meta property="og:description" content="Premium skin care, aesthetic, and health treatments in Gurugram. 68+ Google reviews (4.3 stars). Book your appointment online.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://godental-aesthetic.in/">
+  <meta property="twitter:title" content="GoDental Multispeciality Health & Aesthetic Clinic | Gurugram">
+  <meta property="twitter:description" content="Premium skin care, aesthetic, and health treatments in Gurugram. 68+ Google reviews (4.3 stars). Book your appointment online.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&h=630&q=80">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* DESIGN SYSTEM & VARIABLES */
+    :root {
+      --primary: #0EA5E9;
+      --primary-dark: #0284C7;
+      --primary-light: #E0F2FE;
+      --secondary: #0284C7;
+      --cta: #059669;
+      --cta-hover: #047857;
+      --bg: #F0F9FF;
+      --text: #0F172A;
+      --text-muted: #475569;
+      --text-light: #64748B;
+      --white: #FFFFFF;
+      
+      /* Dimensional Layering Tokens */
+      --border-width: 3px;
+      --border-color: #0F172A;
+      --shadow-color: #0F172A;
+      --shadow-offset-sm: 4px 4px 0px var(--shadow-color);
+      --shadow-offset-md: 8px 8px 0px var(--shadow-color);
+      --shadow-offset-lg: 12px 12px 0px var(--shadow-color);
+      
+      /* Typography */
+      --font-heading: 'Outfit', sans-serif;
+      --font-body: 'Source Sans Pro', sans-serif;
+      
+      /* Animations */
+      --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      --transition-smooth: all 0.3s ease;
+    }
+
+    /* BASE STYLES */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-heading);
+      color: var(--text);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    p {
+      font-size: 1.1rem;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: var(--transition-smooth);
+    }
+
+    /* Accessibility focus ring */
+    *:focus-visible {
+      outline: 3px solid var(--primary);
+      outline-offset: 4px;
+    }
+
+    /* GRID LAYOUT: Interactive Split Dashboard */
+    .dashboard-container {
+      display: grid;
+      grid-template-columns: 1fr;
+      min-height: 100vh;
+    }
+
+    @media (min-width: 1024px) {
+      .dashboard-container {
+        grid-template-columns: 380px 1fr;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .dashboard-container {
+        grid-template-columns: 420px 1fr;
+      }
+    }
+
+    /* LEFT PANEL: Sticky Brand & Operations Column */
+    .left-panel {
+      background-color: var(--white);
+      border-right: var(--border-width) solid var(--border-color);
+      padding: 2.5rem 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      z-index: 100;
+    }
+
+    @media (min-width: 1024px) {
+      .left-panel {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: 380px;
+        height: 100vh;
+        overflow-y: auto;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .left-panel {
+        width: 420px;
+      }
+    }
+
+    /* RIGHT PANEL: Scrollable Content Stream */
+    .right-panel {
+      overflow-x: hidden;
+    }
+
+    @media (min-width: 1024px) {
+      .right-panel {
+        margin-left: 380px;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .right-panel {
+        margin-left: 420px;
+      }
+    }
+
+    /* BRAND / LOGO STYLING */
+    .brand-section {
+      margin-bottom: 2rem;
+    }
+
+    .brand-logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .brand-logo {
+      background-color: var(--primary);
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-sm);
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      font-weight: 800;
+      font-size: 1.5rem;
+    }
+
+    .brand-name {
+      font-size: 1.6rem;
+      line-height: 1.1;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .brand-badge {
+      display: inline-block;
+      background-color: var(--primary-light);
+      border: 2px solid var(--border-color);
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      color: var(--primary-dark);
+      margin-top: 0.5rem;
+    }
+
+    /* DYNAMIC CLINIC STATUS WIDGET */
+    .status-widget {
+      background: var(--bg);
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-sm);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 2rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .status-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      border: 2px solid var(--border-color);
+      margin-top: 0.3rem;
+      flex-shrink: 0;
+    }
+
+    .status-open {
+      background-color: #10B981;
+      box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+    }
+
+    .status-closed {
+      background-color: #EF4444;
+      box-shadow: 0 0 8px rgba(239, 68, 68, 0.6);
+    }
+
+    .status-details {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .status-title {
+      font-weight: 700;
+      color: var(--text);
+      font-family: var(--font-heading);
+      margin-bottom: 0.15rem;
+    }
+
+    /* GOOGLE REVIEWS SUMMARY CARD */
+    .reviews-badge-card {
+      display: block;
+      background-color: var(--white);
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-sm);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 2rem;
+      transition: var(--transition-bounce);
+    }
+
+    .reviews-badge-card:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0px var(--shadow-color);
+    }
+
+    .reviews-badge-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+    }
+
+    .stars-container {
+      display: flex;
+      color: #F59E0B;
+      gap: 0.15rem;
+    }
+
+    .rating-number {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .review-count {
+      font-size: 0.9rem;
+      color: var(--text-light);
+    }
+
+    /* STICKY NAVIGATION */
+    .nav-menu {
+      margin-bottom: 2.5rem;
+    }
+
+    .nav-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .nav-link {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.85rem 1.25rem;
+      background: var(--white);
+      border: 2px solid var(--border-color);
+      border-radius: 8px;
+      font-weight: 600;
+      font-family: var(--font-heading);
+      transition: var(--transition-bounce);
+      cursor: pointer;
+    }
+
+    .nav-link svg {
+      width: 20px;
+      height: 20px;
+      color: var(--text-light);
+      transition: var(--transition-smooth);
+    }
+
+    .nav-link:hover, .nav-link.active {
+      background-color: var(--primary-light);
+      border-color: var(--border-color);
+      transform: translate(-3px, -3px);
+      box-shadow: 4px 4px 0px var(--shadow-color);
+      color: var(--secondary);
+    }
+
+    .nav-link:hover svg, .nav-link.active svg {
+      color: var(--secondary);
+      transform: scale(1.1);
+    }
+
+    /* QUICK CONTACT BOX */
+    .quick-contact-box {
+      border-top: 2px dashed var(--border-color);
+      padding-top: 1.5rem;
+      margin-top: auto;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+    }
+
+    .contact-row-icon {
+      width: 36px;
+      height: 36px;
+      background-color: var(--primary-light);
+      border: 2px solid var(--border-color);
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-row-icon svg {
+      width: 18px;
+      height: 18px;
+      color: var(--secondary);
+    }
+
+    .contact-row-text a {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .contact-row-text a:hover {
+      color: var(--primary);
+    }
+
+    /* PRIMARY CTA BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      padding: 1rem 1.75rem;
+      font-family: var(--font-heading);
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-align: center;
+      border-radius: 10px;
+      border: var(--border-width) solid var(--border-color);
+      cursor: pointer;
+      transition: var(--transition-bounce);
+      position: relative;
+    }
+
+    .btn-primary {
+      background-color: var(--cta);
+      color: var(--white);
+      box-shadow: var(--shadow-offset-sm);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--cta-hover);
+      transform: translate(-4px, -4px);
+      box-shadow: 6px 6px 0px var(--shadow-color);
+    }
+
+    .btn-primary:active {
+      transform: translate(0, 0);
+      box-shadow: 2px 2px 0px var(--shadow-color);
+    }
+
+    .btn-secondary {
+      background-color: var(--white);
+      color: var(--text);
+      box-shadow: var(--shadow-offset-sm);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--primary-light);
+      transform: translate(-4px, -4px);
+      box-shadow: 6px 6px 0px var(--shadow-color);
+    }
+
+    .btn-block {
+      display: flex;
+      width: 100%;
+    }
+
+    /* MAIN CONTENT WRAPPER & SECTIONS */
+    main section {
+      padding: 100px 1.5rem;
+      border-bottom: var(--border-width) solid var(--border-color);
+      background-color: var(--white);
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      main section {
+        padding: 120px 4rem;
+      }
+    }
+
+    main section:nth-child(even) {
+      background-color: var(--bg);
+    }
+
+    .section-header {
+      max-width: 700px;
+      margin-bottom: 4rem;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background-color: var(--primary-light);
+      border: 2px solid var(--border-color);
+      color: var(--primary-dark);
+      padding: 0.35rem 1rem;
+      border-radius: 9999px;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      box-shadow: 2px 2px 0px var(--border-color);
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 800;
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    @media (min-width: 768px) {
+      .section-title {
+        font-size: 3.2rem;
+      }
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      font-size: 1.2rem;
+    }
+
+    /* HERO CANVAS (Dimensional Layers) */
+    .hero-section {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      background-color: var(--bg) !important;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3.5rem;
+      align-items: center;
+      width: 100%;
+    }
+
+    @media (min-width: 1200px) {
+      .hero-grid {
+        grid-template-columns: 1.2fr 1fr;
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+    }
+
+    .hero-badge-row {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-title {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero-title {
+        font-size: 4rem;
+      }
+    }
+
+    .hero-title span {
+      display: block;
+      color: var(--primary-dark);
+    }
+
+    .hero-description {
+      font-size: 1.25rem;
+      color: var(--text-muted);
+      margin-bottom: 2.5rem;
+      max-width: 600px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* HERO IMAGE CONTAINER (Stacked Dimensional Art) */
+    .hero-art-container {
+      position: relative;
+      width: 100%;
+      height: 400px;
+      margin-top: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .hero-art-container {
+        height: 500px;
+      }
+    }
+
+    .hero-art-bg-layer {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 90%;
+      height: 90%;
+      background-color: var(--primary-light);
+      border: var(--border-width) solid var(--border-color);
+      border-radius: 20px;
+      z-index: 1;
+    }
+
+    .hero-art-image-layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 90%;
+      height: 90%;
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-lg);
+      border-radius: 20px;
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .hero-art-image-layer img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(1.05);
+    }
+
+    /* Overlapping Stats Card on Hero */
+    .hero-stats-overlay {
+      position: absolute;
+      bottom: -20px;
+      right: 0;
+      background: var(--white);
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-md);
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      z-index: 3;
+      transition: var(--transition-bounce);
+    }
+
+    .hero-stats-overlay:hover {
+      transform: translate(-4px, -4px);
+      box-shadow: 12px 12px 0px var(--shadow-color);
+    }
+
+    .hero-stats-icon {
+      width: 48px;
+      height: 48px;
+      background-color: #FEF3C7;
+      border: 2px solid var(--border-color);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #D97706;
+    }
+
+    .hero-stats-number {
+      font-size: 1.75rem;
+      font-weight: 800;
+      line-height: 1;
+      font-family: var(--font-heading);
+    }
+
+    .hero-stats-label {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* CLINIC METRICS / STATS SECTION */
+    .metrics-bar {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+      background-color: var(--text);
+      border: var(--border-width) solid var(--border-color);
+      border-radius: 16px;
+      padding: 2.5rem 1.5rem;
+      box-shadow: var(--shadow-offset-md);
+      margin-top: -60px;
+      position: relative;
+      z-index: 15;
+    }
+
+    @media (min-width: 768px) {
+      .metrics-bar {
+        grid-template-columns: repeat(4, 1fr);
+        padding: 3rem 2rem;
+      }
+    }
+
+    .metric-card {
+      text-align: center;
+      color: var(--white);
+      border-right: 2px dashed rgba(255,255,255,0.2);
+    }
+
+    .metric-card:last-child {
+      border-right: none;
+    }
+
+    @media (max-width: 767px) {
+      .metric-card:nth-child(2) {
+        border-right: none;
+      }
+      .metric-card:nth-child(3) {
+        border-right: 2px dashed rgba(255,255,255,0.2);
+      }
+    }
+
+    .metric-value {
+      font-family: var(--font-heading);
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 0.25rem;
+    }
+
+    .metric-title {
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.7);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      font-weight: 600;
+    }
+
+    /* TRANSFORMATION GRID: Problem -> Solution */
+    .transformation-container {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+    }
+
+    .transform-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      border: var(--border-width) solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-offset-md);
+      background-color: var(--white);
+    }
+
+    @media (min-width: 992px) {
+      .transform-row {
+        grid-template-columns: 1fr 1.2fr;
+      }
+    }
+
+    .transform-problem-box {
+      background-color: #FEF2F2;
+      border-bottom: var(--border-width) solid var(--border-color);
+      padding: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    @media (min-width: 992px) {
+      .transform-problem-box {
+        border-bottom: none;
+        border-right: var(--border-width) solid var(--border-color);
+      }
+    }
+
+    .transform-problem-title {
+      color: #991B1B;
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .transform-problem-text {
+      color: #7F1D1D;
+    }
+
+    .transform-solution-box {
+      background-color: #ECFDF5;
+      padding: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .transform-solution-title {
+      color: #065F46;
+      font-size: 1.4rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .transform-solution-text {
+      color: #064E3B;
+      margin-bottom: 1.5rem;
+    }
+
+    .transform-bullet-list {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .transform-bullet-list {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .transform-bullet-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      color: #064E3B;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    .transform-bullet-item svg {
+      width: 18px;
+      height: 18px;
+      color: var(--cta);
+      flex-shrink: 0;
+    }
+
+    /* CURATED SERVICES SECTION */
+    .services-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .services-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .service-card {
+      background: var(--white);
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-md);
+      border-radius: 16px;
+      padding: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      transition: var(--transition-bounce);
+    }
+
+    .service-card:hover {
+      transform: translate(-6px, -6px);
+      box-shadow: var(--shadow-offset-lg);
+    }
+
+    .service-icon-wrapper {
+      background-color: var(--primary-light);
+      border: 2px solid var(--border-color);
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      box-shadow: 3px 3px 0px var(--border-color);
+    }
+
+    .service-icon-wrapper svg {
+      width: 30px;
+      height: 30px;
+      color: var(--primary-dark);
+    }
+
+    .service-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .service-description {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .service-meta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      background-color: var(--bg);
+      border: 2px solid var(--border-color);
+      padding: 0.35rem 0.75rem;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      align-self: flex-start;
+    }
+
+    .service-meta-badge svg {
+      width: 16px;
+      height: 16px;
+      color: var(--primary-dark);
+    }
+
+    /* ABOUT CLINIC (GoDental Story) */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3.5rem;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .about-images-composition {
+      position: relative;
+      height: 420px;
+    }
+
+    .about-photo-back {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 75%;
+      height: 80%;
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-md);
+      border-radius: 16px;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .about-photo-back img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-photo-front {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 70%;
+      height: 75%;
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-lg);
+      border-radius: 16px;
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .about-photo-front img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-content {
+      padding-right: 1rem;
+    }
+
+    .about-bullets {
+      list-style: none;
+      margin-top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .about-bullet-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+    }
+
+    .about-bullet-icon {
+      background-color: var(--primary-light);
+      border: 2px solid var(--border-color);
+      border-radius: 8px;
+      padding: 0.4rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary-dark);
+      flex-shrink: 0;
+      margin-top: 0.15rem;
+    }
+
+    .about-bullet-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .about-bullet-text h4 {
+      font-size: 1.1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .about-bullet-text p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* PATIENT WALL (Testimonials) */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1200px) {
+      .testimonials-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .testimonial-card {
+      background-color: var(--white);
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-md);
+      border-radius: 16px;
+      padding: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition-bounce);
+    }
+
+    .testimonial-card:hover {
+      transform: translate(-6px, -6px);
+      box-shadow: var(--shadow-offset-lg);
+    }
+
+    .testimonial-rating {
+      margin-bottom: 1rem;
+    }
+
+    .testimonial-quote {
+      font-style: italic;
+      color: var(--text);
+      font-size: 1.05rem;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .testimonial-quote::before {
+      content: '“';
+      font-family: var(--font-heading);
+      font-size: 4rem;
+      line-height: 0;
+      color: var(--primary-light);
+      position: absolute;
+      top: 15px;
+      left: -15px;
+      z-index: -1;
+    }
+
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      border-top: 1.5px dashed var(--border-color);
+      padding-top: 1rem;
+    }
+
+    .testimonial-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--border-color);
+      background-color: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .testimonial-info h4 {
+      font-size: 1.05rem;
+      line-height: 1.2;
+    }
+
+    .testimonial-info span {
+      font-size: 0.85rem;
+      color: var(--text-light);
+    }
+
+    /* OPERATIONAL: Business Hours, Map & Booking */
+    .operational-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3.5rem;
+    }
+
+    @media (min-width: 1200px) {
+      .operational-grid {
+        grid-template-columns: 1fr 1.2fr;
+      }
+    }
+
+    /* Contact Form Styling */
+    .booking-card {
+      background-color: var(--white);
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: var(--shadow-offset-lg);
+      border-radius: 20px;
+      padding: 3rem 2rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .form-label {
+      display: block;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.85rem 1.25rem;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      border: 2px solid var(--border-color);
+      border-radius: 8px;
+      background-color: var(--bg);
+      color: var(--text);
+      transition: var(--transition-smooth);
+    }
+
+    .form-control:focus {
+      outline: none;
+      background-color: var(--white);
+      border-color: var(--primary);
+      box-shadow: 4px 4px 0px var(--border-color);
+    }
+
+    .form-error {
+      color: #DC2626;
+      font-size: 0.85rem;
+      margin-top: 0.35rem;
+      display: none;
+      font-weight: 600;
+    }
+
+    textarea.form-control {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    /* Form success overlay states */
+    .booking-success-box {
+      display: none;
+      text-align: center;
+      background-color: #ECFDF5;
+      border: var(--border-width) dashed var(--cta);
+      border-radius: 12px;
+      padding: 2.5rem;
+      animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    @keyframes popIn {
+      from { transform: scale(0.9); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    .booking-success-icon {
+      width: 64px;
+      height: 64px;
+      background-color: var(--cta);
+      border: var(--border-width) solid var(--border-color);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--white);
+      margin: 0 auto 1.5rem;
+      box-shadow: 4px 4px 0px var(--border-color);
+    }
+
+    .booking-success-icon svg {
+      width: 32px;
+      height: 32px;
+    }
+
+    .booking-success-title {
+      font-size: 1.8rem;
+      color: #065F46;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Map & Info Panel */
+    .operational-info-panel {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .hours-card {
+      background-color: var(--text);
+      color: var(--white);
+      border: var(--border-width) solid var(--border-color);
+      border-radius: 16px;
+      padding: 2.5rem;
+      box-shadow: var(--shadow-offset-md);
+    }
+
+    .hours-card h3 {
+      color: var(--white);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hours-card h3 svg {
+      width: 24px;
+      height: 24px;
+      color: var(--primary);
+    }
+
+    .hours-list {
+      list-style: none;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 0.75rem 0;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+    }
+
+    .hours-row:last-child {
+      border-bottom: none;
+    }
+
+    .hours-day {
+      font-weight: 600;
+    }
+
+    .hours-time {
+      font-family: var(--font-heading);
+      color: var(--primary-light);
+    }
+
+    .map-frame-wrapper {
+      border: var(--border-width) solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-offset-md);
+      height: 320px;
+      position: relative;
+    }
+
+    .map-frame-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* FOOTER */
+    footer {
+      background-color: var(--text);
+      color: var(--white);
+      padding: 4rem 1.5rem;
+      border-top: var(--border-width) solid var(--border-color);
+    }
+
+    @media (min-width: 768px) {
+      footer {
+        padding: 5rem 4rem;
+      }
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 3rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+      }
+    }
+
+    .footer-brand h2 {
+      color: var(--white);
+      font-size: 1.75rem;
+      margin-bottom: 1rem;
+    }
+
+    .footer-description {
+      color: rgba(255, 255, 255, 0.7);
+      margin-bottom: 1.5rem;
+      font-size: 1rem;
+      max-width: 400px;
+    }
+
+    .footer-title {
+      font-size: 1.25rem;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+      position: relative;
+      padding-bottom: 0.5rem;
+    }
+
+    .footer-title::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 40px;
+      height: 3px;
+      background-color: var(--primary);
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .footer-link a {
+      color: rgba(255, 255, 255, 0.7);
+      font-size: 0.95rem;
+    }
+
+    .footer-link a:hover {
+      color: var(--primary);
+      padding-left: 5px;
+    }
+
+    .footer-copyright {
+      max-width: 1200px;
+      margin: 3rem auto 0;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    @media (min-width: 768px) {
+      .footer-copyright {
+        flex-direction: row;
+      }
+    }
+
+    /* FLOATERS: Call & WhatsApp */
+    .whatsapp-floater {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background-color: #25D366;
+      color: var(--white);
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      border: var(--border-width) solid var(--border-color);
+      box-shadow: 4px 4px 0px var(--border-color);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      transition: var(--transition-bounce);
+    }
+
+    .whatsapp-floater:hover {
+      transform: scale(1.1) rotate(10deg);
+      box-shadow: 6px 6px 0px var(--border-color);
+    }
+
+    .whatsapp-floater svg {
+      width: 32px;
+      height: 32px;
+      fill: currentColor;
+    }
+
+    /* SCROLL ANIMATION STATES */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+
+    .reveal-item.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Respects prefers-reduced-motion */
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Google LocalBusiness JSON-LD Schema -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "GoDental Multispeciality Health and Aesthetic Clinic",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&h=630&q=80",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shop No 76 2nd, Ss Omnia, Sector 86 Rd, Sector 86",
+        "addressLocality": "Gurugram",
+        "addressRegion": "Haryana",
+        "postalCode": "122012",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 28.399568775791784,
+        "longitude": 76.9338923762691
+      },
+      "url": "https://godental-aesthetic.in/",
+      "telephone": "+918178813371",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.3",
+        "reviewCount": "68"
+      }
+    }
+  </script>
+
+  <!-- DASHBOARD CONTAINER -->
+  <div class="dashboard-container">
+
+    <!-- LEFT STICKY PANEL: Brand, Navigation & Real-time Info -->
+    <aside class="left-panel" aria-label="Clinic Navigation and Status">
+      <div>
+        <!-- Brand Details -->
+        <div class="brand-section">
+          <div class="brand-logo-container">
+            <div class="brand-logo" aria-hidden="true">GD</div>
+            <h1 class="brand-name">GoDental</h1>
+          </div>
+          <span class="brand-badge">Skin Care & Health</span>
+        </div>
+
+        <!-- Real-time Live Status Widget -->
+        <div class="status-widget" id="status-card" aria-live="polite">
+          <div class="status-dot status-open" id="clinic-status-badge"></div>
+          <div class="status-details">
+            <p class="status-title" id="status-card-title">Clinic Availability</p>
+            <p id="clinic-status-text">Checking live status...</p>
+          </div>
+        </div>
+
+        <!-- Google Reviews Highlight -->
+        <a href="#reviews" class="reviews-badge-card" aria-label="Read our 68 Google reviews with average rating 4.3 stars">
+          <div class="reviews-badge-header">
+            <span class="rating-number">4.3 / 5</span>
+            <div class="stars-container" aria-hidden="true">
+              <!-- Inline SVGs for Stars -->
+              <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18" opacity="0.3"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+            </div>
+          </div>
+          <span class="review-count">68 verified Google reviews</span>
+        </a>
+
+        <!-- Custom Sidebar Navigation Links -->
+        <nav class="nav-menu" aria-label="Page Navigation">
+          <ul class="nav-list">
+            <li>
+              <a href="#hero" class="nav-link active" data-section="hero">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                Home
+              </a>
+            </li>
+            <li>
+              <a href="#concerns" class="nav-link" data-section="concerns">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Common Concerns
+              </a>
+            </li>
+            <li>
+              <a href="#services" class="nav-link" data-section="services">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/></svg>
+                Our Treatments
+              </a>
+            </li>
+            <li>
+              <a href="#about" class="nav-link" data-section="about">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                Clinic Story
+              </a>
+            </li>
+            <li>
+              <a href="#booking" class="nav-link" data-section="booking">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                Book Visit
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Quick Contact Footer Anchor -->
+      <div class="quick-contact-box">
+        <div class="contact-row">
+          <div class="contact-row-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          </div>
+          <div class="contact-row-text">
+            <span>Call Clinic:</span><br>
+            <a href="tel:+918178813371">+91 81788 13371</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-row-icon" aria-hidden="true">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div class="contact-row-text">
+            <span>Address:</span><br>
+            <a href="https://maps.google.com/?q=Shop+No+76+2nd+Ss+Omnia+Sector+86+Gurugram" target="_blank" rel="noopener noreferrer">SS Omnia, Sector 86, Gurugram</a>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT SCROLLABLE PANEL: Content Stream -->
+    <div class="right-panel">
+      <main>
+
+        <!-- HERO CANVAS SECTION -->
+        <section id="hero" class="hero-section" aria-label="Introduction">
+          <div class="hero-grid">
+            <div class="hero-content">
+              <div class="hero-badge-row">
+                <span class="section-tag">Skin & Dental Multispeciality</span>
+              </div>
+              <h2 class="hero-title">
+                Complete health,
+                <span>complete confidence.</span>
+              </h2>
+              <p class="hero-description">
+                Experience dermatologist-led medical skin treatments and premium aesthetic solutions tailored to your unique biology, right in the heart of Sector 86, Gurugram.
+              </p>
+              <div class="hero-actions">
+                <a href="#booking" class="btn btn-primary">Book Consultation</a>
+                <a href="#services" class="btn btn-secondary">Explore Treatments</a>
+              </div>
+            </div>
+            
+            <div class="hero-art-container">
+              <div class="hero-art-bg-layer" aria-hidden="true"></div>
+              <div class="hero-art-image-layer">
+                <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=700&h=600&q=80" 
+                     width="700" height="600" 
+                     alt="Clean, modern consultation room at GoDental Health and Aesthetic Clinic in Gurugram">
+              </div>
+              
+              <!-- Overlapping Live Google Reviews Stats Widget -->
+              <div class="hero-stats-overlay">
+                <div class="hero-stats-icon" aria-hidden="true">
+                  <svg fill="currentColor" viewBox="0 0 20 20" width="24" height="24"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                </div>
+                <div>
+                  <div class="hero-stats-number">4.3★</div>
+                  <div class="hero-stats-label">68+ Google Reviews</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- STATS / METRICS HUB -->
+        <section id="metrics" style="background-color: var(--bg); padding: 60px 1.5rem;" aria-label="Clinic statistics">
+          <div class="metrics-bar reveal-item">
+            <div class="metric-card">
+              <div class="metric-value" data-target="5000" data-suffix="+">0+</div>
+              <div class="metric-title">Patients Treated</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value" data-target="68" data-suffix="+">0+</div>
+              <div class="metric-title">Google Reviews</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value" data-target="4.3" data-decimals="1" data-suffix="★">0★</div>
+              <div class="metric-title">Star Rating</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-value" data-target="100" data-suffix="%">0%</div>
+              <div class="metric-title">Safety Rating</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TRANSFORMATION / CONCERNS GRID (Problem -> Solution) -->
+        <section id="concerns" aria-labelledby="concerns-title">
+          <div class="section-header reveal-item">
+            <span class="section-tag">Transformation Journey</span>
+            <h2 id="concerns-title" class="section-title">Common Concerns & Clinical Answers</h2>
+            <p class="section-subtitle">We don't just treat symptoms. We diagnose the root cause to build permanent health and confidence.</p>
+          </div>
+
+          <div class="transformation-container">
+            <!-- Problem 1 -->
+            <div class="transform-row reveal-item">
+              <div class="transform-problem-box">
+                <h3 class="transform-problem-title">
+                  <!-- Exclamation Icon -->
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                  Acne and Persistent Scarring
+                </h3>
+                <p class="transform-problem-text">Hormonal breakouts, oily skin, and stubborn dark spots or physical scars that lower your self-esteem and resist over-the-counter creams.</p>
+              </div>
+              <div class="transform-solution-box">
+                <h3 class="transform-solution-title">
+                  <!-- Check Icon -->
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  Dermatologist-Led Laser & Peel Plans
+                </h3>
+                <p class="transform-solution-text">Active acne control using medical-grade chemical peels followed by laser skin resurfacing and subcision to physically raise scars.</p>
+                <ul class="transform-bullet-list">
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Custom salicylic/glycolic peels
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Pore-clearing extractions
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Fractional CO2 laser therapy
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Dermal rebuilding treatments
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Problem 2 -->
+            <div class="transform-row reveal-item">
+              <div class="transform-problem-box">
+                <h3 class="transform-problem-title">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                  Aging Skin & Volume Loss
+                </h3>
+                <p class="transform-problem-text">Fine lines, wrinkles around the eyes and mouth, sagging jawlines, and overall loss of skin elasticity due to natural aging and pollution.</p>
+              </div>
+              <div class="transform-solution-box">
+                <h3 class="transform-solution-title">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  Collagen-Boosting Rejuvenation
+                </h3>
+                <p class="transform-solution-text">Non-surgical, clinically-backed therapies aimed at stimulating the body's natural collagen and elastin structures.</p>
+                <ul class="transform-bullet-list">
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Microneedling RF (MNRF)
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Hyaluronic acid hydration
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Anti-aging clinical facials
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Customized skin tightening
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Problem 3 -->
+            <div class="transform-row reveal-item">
+              <div class="transform-problem-box">
+                <h3 class="transform-problem-title">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                  Smile Imbalances & Tooth Stains
+                </h3>
+                <p class="transform-problem-text">Chipped teeth, structural misalignments, or heavy yellowing from tea, coffee, and daily wear that makes you hesitate to smile in photos.</p>
+              </div>
+              <div class="transform-solution-box">
+                <h3 class="transform-solution-title">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="24" height="24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  Cosmetic Smile Design
+                </h3>
+                <p class="transform-solution-text">Comprehensive aesthetic dental modifications blending advanced teeth whitening, high-strength veneers, and invisible aligners.</p>
+                <ul class="transform-bullet-list">
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Zoom teeth whitening (laser)
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Porcelain & composite veneers
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Invisalign clear aligners
+                  </li>
+                  <li class="transform-bullet-item">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                    Full mouth aesthetic restoration
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SERVICES DECK SECTION -->
+        <section id="services" aria-labelledby="services-title">
+          <div class="section-header reveal-item">
+            <span class="section-tag">Clinical Catalog</span>
+            <h2 id="services-title" class="section-title">Specialized Treatments</h2>
+            <p class="section-subtitle">We deploy US-FDA approved technologies and medical expertise to deliver clean, clinical results safely.</p>
+          </div>
+
+          <div class="services-grid">
+            <!-- Service 1 -->
+            <article class="service-card reveal-item">
+              <div class="service-icon-wrapper" aria-hidden="true">
+                <!-- Sparkles icon -->
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
+              </div>
+              <h3 class="service-title">Aesthetic Dermatology</h3>
+              <p class="service-description">Medical peels, micro-dermabrasion, and personalized chemical resurfacing to eliminate dark spots, control oils, and reset overall skin health.</p>
+              <div class="service-meta-badge">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                Dermatologist Administered
+              </div>
+            </article>
+
+            <!-- Service 2 -->
+            <article class="service-card reveal-item">
+              <div class="service-icon-wrapper" aria-hidden="true">
+                <!-- User icon -->
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
+              </div>
+              <h3 class="service-title">Anti-Aging Therapies</h3>
+              <p class="service-description">Non-invasive collagen remodeling, microneedling RF, and intense hydration infusions designed to lift skin tissues and diminish wrinkles.</p>
+              <div class="service-meta-badge">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                FDA-Approved Devices
+              </div>
+            </article>
+
+            <!-- Service 3 -->
+            <article class="service-card reveal-item">
+              <div class="service-icon-wrapper" aria-hidden="true">
+                <!-- Droplet icon -->
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+              </div>
+              <h3 class="service-title">Medical Grade Facials</h3>
+              <p class="service-description">Multi-step deep pore cleansing, vacuum extractions, and localized vitamin serum pushes to protect and soothe skin from heavy city pollution.</p>
+              <div class="service-meta-badge">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                Immediate Glow
+              </div>
+            </article>
+
+            <!-- Service 4 -->
+            <article class="service-card reveal-item">
+              <div class="service-icon-wrapper" aria-hidden="true">
+                <!-- EmojiHappy icon (representing smile) -->
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              </div>
+              <h3 class="service-title">Smile Design & Whitening</h3>
+              <p class="service-description">State-of-the-art dental aesthetic improvements including custom veneers, professional laser teeth whitening, and alignment therapies.</p>
+              <div class="service-meta-badge">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                Cosmetic Specialists
+              </div>
+            </article>
+
+            <!-- Service 5 -->
+            <article class="service-card reveal-item">
+              <div class="service-icon-wrapper" aria-hidden="true">
+                <!-- Eye icon (representing precise skin focus) -->
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+              </div>
+              <h3 class="service-title">Acne Scar Rebuilding</h3>
+              <p class="service-description">Targeted micro-needling, subcision, and customized chemical peel combinations to break down scar tissue and smooth skin surfaces.</p>
+              <div class="service-meta-badge">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                Deep Scar Remodeling
+              </div>
+            </article>
+
+            <!-- Service 6 -->
+            <article class="service-card reveal-item">
+              <div class="service-icon-wrapper" aria-hidden="true">
+                <!-- LightningBolt icon -->
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <h3 class="service-title">Laser Hair Reduction</h3>
+              <p class="service-description">Painless, high-precision triple-wavelength laser systems to achieve permanent body and facial hair reduction across all skin tones.</p>
+              <div class="service-meta-badge">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                US FDA-Approved Lasers
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ABOUT CLINIC STORY SECTION (Dimensional Layers) -->
+        <section id="about" aria-labelledby="about-title">
+          <div class="about-grid">
+            <div class="about-images-composition" aria-hidden="true">
+              <!-- Stacked layered images composition -->
+              <div class="about-photo-back">
+                <img src="https://images.unsplash.com/photo-1579684389782-64d84b5e905d?auto=format&fit=crop&w=600&h=500&q=80" 
+                     width="600" height="500" 
+                     alt="Dermatologist consultation in progress" loading="lazy">
+              </div>
+              <div class="about-photo-front">
+                <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&w=600&h=500&q=80" 
+                     width="600" height="500" 
+                     alt="Clinical skin analysis equipment" loading="lazy">
+              </div>
+            </div>
+
+            <div class="about-content">
+              <span class="section-tag">Our History</span>
+              <h2 id="about-title" class="section-title">The GoDental Story</h2>
+              <p>
+                Established as a premier destination for holistic healthcare, GoDental Multispeciality Health and Aesthetic Clinic in Gurugram merges expert medical dermatology, clinical skin therapies, and advanced dental aesthetics under one roof.
+              </p>
+              <br>
+              <p>
+                We believe that cosmetic enhancements should respect personal physiology. Every therapy plan starts with a comprehensive medical diagnosis of skin behavior, lifestyle patterns, and tissue structural needs.
+              </p>
+
+              <ul class="about-bullets">
+                <li class="about-bullet-item">
+                  <div class="about-bullet-icon" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  </div>
+                  <div class="about-bullet-text">
+                    <h4>Dermatologist-Driven Plans</h4>
+                    <p>Every skin diagnostic protocol and clinical routine is run directly under qualified specialist supervision.</p>
+                  </div>
+                </li>
+                <li class="about-bullet-item">
+                  <div class="about-bullet-icon" aria-hidden="true">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  </div>
+                  <div class="about-bullet-text">
+                    <h4>Sterility & Clinical Standards</h4>
+                    <p>We enforce strict multi-tier instrument sterilization and cleanroom standards across all procedures.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- PATIENT WALL (Testimonials) -->
+        <section id="reviews" aria-labelledby="reviews-title">
+          <div class="section-header reveal-item">
+            <span class="section-tag">Testimonials</span>
+            <h2 id="reviews-title" class="section-title">Verified Google Reviews</h2>
+            <p class="section-subtitle">Read what our patients say about their journeys toward skin clarity and restored confidence.</p>
+          </div>
+
+          <div class="testimonials-grid">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card reveal-item">
+              <div>
+                <div class="testimonial-rating" aria-label="5 out of 5 stars">
+                  <div class="stars-container" aria-hidden="true">
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  </div>
+                </div>
+                <blockquote class="testimonial-quote">
+                  "I visited GoDental for acne scar treatment. The dermatological team was extremely professional, explaining each peel and laser session. The depth of my scars has visibly reduced in 3 sessions."
+                </blockquote>
+              </div>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-hidden="true">RS</div>
+                <div class="testimonial-info">
+                  <h4>Rohan Sharma</h4>
+                  <span>Sector 86, Gurugram</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card reveal-item">
+              <div>
+                <div class="testimonial-rating" aria-label="5 out of 5 stars">
+                  <div class="stars-container" aria-hidden="true">
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  </div>
+                </div>
+                <blockquote class="testimonial-quote">
+                  "Excellent experience for clinical aesthetic care. The facility is hygienic, sterile, and uses modern equipment. Dr. provided custom suggestions that worked very quickly. High recommended."
+                </blockquote>
+              </div>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-hidden="true">PG</div>
+                <div class="testimonial-info">
+                  <h4>Priya Goel</h4>
+                  <span>Gurugram, Haryana</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card reveal-item">
+              <div>
+                <div class="testimonial-rating" aria-label="4 out of 5 stars">
+                  <div class="stars-container" aria-hidden="true">
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    <svg fill="currentColor" viewBox="0 0 20 20" width="18" height="18" opacity="0.3"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                  </div>
+                </div>
+                <blockquote class="testimonial-quote">
+                  "I had a severe pigmentation issue caused by Gurugram's heavy pollution. The tailored chemical peels recommended here did wonders. The staff is polite, and they give very honest advice."
+                </blockquote>
+              </div>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar" aria-hidden="true">AR</div>
+                <div class="testimonial-info">
+                  <h4>Anjali Rao</h4>
+                  <span>Gurugram, Haryana</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- OPERATIONAL: Booking Form, Map & Hours -->
+        <section id="booking" aria-labelledby="booking-title">
+          <div class="section-header reveal-item">
+            <span class="section-tag">Booking Studio</span>
+            <h2 id="booking-title" class="section-title">Schedule Your Visit</h2>
+            <p class="section-subtitle">Fill out the quick secure booking form below, or tap the floating WhatsApp button to chat directly with our front desk.</p>
+          </div>
+
+          <div class="operational-grid">
+            <!-- Booking Form -->
+            <div class="booking-card reveal-item">
+              <!-- Success State -->
+              <div class="booking-success-box" id="booking-success" role="status">
+                <div class="booking-success-icon">
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <h3 class="booking-success-title">Appointment Requested!</h3>
+                <p>We received your inquiry. Our clinical representative will call you shortly on your registered number to confirm your exact slot.</p>
+              </div>
+
+              <!-- Active Form -->
+              <form id="appointment-form" novalidate>
+                <div class="form-group">
+                  <label for="form-name" class="form-label">Patient Full Name *</label>
+                  <input type="text" id="form-name" name="name" class="form-control" placeholder="Enter your full name" required>
+                  <span class="form-error" id="error-name">Please enter your name.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-phone" class="form-label">Phone Number *</label>
+                  <input type="tel" id="form-phone" name="phone" class="form-control" placeholder="e.g. +91 98765 43210" required>
+                  <span class="form-error" id="error-phone">Please enter a valid 10-digit Indian phone number.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-service" class="form-label">Service Required *</label>
+                  <select id="form-service" name="service" class="form-control" required>
+                    <option value="" disabled selected>Select a treatment category</option>
+                    <option value="Aesthetic Dermatology">Aesthetic Dermatology / Skin Peels</option>
+                    <option value="Anti-Aging Care">Anti-Aging Therapies</option>
+                    <option value="Medical Facials">Medical Grade Facials</option>
+                    <option value="Smile Design">Cosmetic Smile Design & Whitening</option>
+                    <option value="Acne Scar Rebuilding">Acne Scar Rebuilding</option>
+                    <option value="Laser Hair Reduction">Laser Hair Reduction</option>
+                  </select>
+                  <span class="form-error" id="error-service">Please select a service.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="form-message" class="form-label">Message / Clinical Concerns (Optional)</label>
+                  <textarea id="form-message" name="message" class="form-control" placeholder="Describe what you would like to consult on..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                  Send Booking Request
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                </button>
+              </form>
+            </div>
+
+            <!-- Operations Info, Hours, and Map -->
+            <div class="operational-info-panel reveal-item">
+              <!-- Business Hours Panel -->
+              <div class="hours-card">
+                <h3>
+                  <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                  Operational Hours
+                </h3>
+                <ul class="hours-list">
+                  <li class="hours-row">
+                    <span class="hours-day">Monday</span>
+                    <span class="hours-time">10:00 AM - 08:00 PM</span>
+                  </li>
+                  <li class="hours-row">
+                    <span class="hours-day">Tuesday</span>
+                    <span class="hours-time">10:00 AM - 08:00 PM</span>
+                  </li>
+                  <li class="hours-row">
+                    <span class="hours-day">Wednesday</span>
+                    <span class="hours-time">10:00 AM - 08:00 PM</span>
+                  </li>
+                  <li class="hours-row">
+                    <span class="hours-day">Thursday</span>
+                    <span class="hours-time">10:00 AM - 08:00 PM</span>
+                  </li>
+                  <li class="hours-row">
+                    <span class="hours-day">Friday</span>
+                    <span class="hours-time">10:00 AM - 08:00 PM</span>
+                  </li>
+                  <li class="hours-row">
+                    <span class="hours-day">Saturday</span>
+                    <span class="hours-time">10:00 AM - 08:00 PM</span>
+                  </li>
+                  <li class="hours-row" style="border-bottom: none;">
+                    <span class="hours-day">Sunday</span>
+                    <span class="hours-time" style="color: var(--primary);">10:00 AM - 02:00 PM</span>
+                  </li>
+                </ul>
+              </div>
+
+              <!-- Interactive Maps Container -->
+              <div class="map-frame-wrapper">
+                <iframe 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3509.6896245009586!2d76.9338923762691!3d28.399568775791784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d3d5c55555555%3A0x884c7e6c387b3701!2sSS%20Omnia!5e0!3m2!1sen!2sin!4v1717800000000!5m2!1sen!2sin" 
+                  title="GoDental Clinic SS Omnia Sector 86 Gurugram Location Map"
+                  loading="lazy"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- FOOTER -->
+      <footer>
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <h2>GoDental</h2>
+            <p class="footer-description">
+              GoDental Multispeciality Health and Aesthetic Clinic in Gurugram offers world-class, FDA-approved dermatological and cosmetic dentistry treatments designed to rebuild confidence.
+            </p>
+          </div>
+          <div>
+            <h3 class="footer-title">Navigation</h3>
+            <ul class="footer-links">
+              <li class="footer-link"><a href="#hero">Home</a></li>
+              <li class="footer-link"><a href="#concerns">Common Concerns</a></li>
+              <li class="footer-link"><a href="#services">Our Treatments</a></li>
+              <li class="footer-link"><a href="#about">Clinic Story</a></li>
+              <li class="footer-link"><a href="#booking">Book Appointment</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-title">Contact details</h3>
+            <ul class="footer-links" style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">
+              <li>Shop No 76 2nd, SS Omnia,</li>
+              <li>Sector 86 Road, Sector 86,</li>
+              <li>Gurugram, Haryana 122012</li>
+              <li style="margin-top: 1rem; color: white;"><strong>Phone:</strong> <a href="tel:+918178813371" style="color: var(--primary);">+91 81788 13371</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-copyright">
+          <span>&copy; 2026 GoDental Clinic Gurugram. All rights reserved.</span>
+          <span>Designed with Premium Aesthetic Standards.</span>
+        </div>
+      </footer>
+    </div>
+
+  </div>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/918178813371?text=Hello%2C%20I%20would%20like%20to%20book%20a%20skin%2Fhealth%20consultation%20at%20GoDental%20Clinic." 
+     class="whatsapp-floater" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Chat with GoDental front desk on WhatsApp">
+    <!-- WhatsApp SVG icon -->
+    <svg viewBox="0 0 24 24">
+      <path d="M12.012 2c-5.506 0-9.989 4.478-9.989 9.984 0 1.758.459 3.474 1.33 4.988L2 22l5.139-1.347c1.472.802 3.125 1.226 4.815 1.226 5.508 0 9.991-4.479 9.991-9.986 0-2.67-1.037-5.18-2.92-7.062C17.143 2.95 14.632 2 12.012 2zm5.727 14.004c-.25.707-1.246 1.282-1.71 1.344-.45.061-.884.288-2.86-.499-2.525-1.006-4.148-3.568-4.275-3.738-.124-.168-1.018-1.349-1.018-2.574 0-1.226.643-1.83.874-2.079.231-.25.502-.311.669-.311h.478c.17 0 .399-.063.626.491.228.556.782 1.905.85 2.043.069.138.115.299.023.483-.092.185-.14.3-.277.458-.139.158-.291.353-.416.474-.139.134-.284.281-.123.556.161.275.717 1.18 1.536 1.91.106.095.195.14.3.2.106.06.311.168.428.043.118-.125.509-.59.645-.79.137-.2.274-.168.458-.1.185.068 1.171.554 1.373.655.204.103.339.153.388.239.049.088.049.508-.201 1.215z"/>
+    </svg>
+  </a>
+
+  <!-- VANILLA JAVASCRIPT CONTROLLERS -->
+  <script>
+    // 1. REAL-TIME CLINIC STATUS CALCULATOR (IST TIME)
+    function updateClinicStatus() {
+      // Get current local system time
+      const now = new Date();
+      // Calculate UTC time in milliseconds
+      const utc = now.getTime() + (now.getTimezoneOffset() * 60000);
+      // Offset for Indian Standard Time is GMT +5.5 hours (5.5 * 3600000 ms)
+      const istTime = new Date(utc + 19800000);
+      
+      const day = istTime.getDay(); // 0 is Sunday, 1 is Monday, etc.
+      const hours = istTime.getHours();
+      const minutes = istTime.getMinutes();
+      const timeFloat = hours + (minutes / 60);
+      
+      let isOpen = false;
+      let nextStatusChange = "";
+      
+      if (day === 0) { // Sunday
+        if (timeFloat >= 10 && timeFloat < 14) {
+          isOpen = true;
+          nextStatusChange = "Closes at 2:00 PM";
+        } else {
+          isOpen = false;
+          nextStatusChange = "Opens Monday at 10:00 AM";
+        }
+      } else { // Monday - Saturday
+        if (timeFloat >= 10 && timeFloat < 20) {
+          isOpen = true;
+          nextStatusChange = "Closes at 8:00 PM";
+        } else {
+          isOpen = false;
+          if (day === 6) { // Saturday night
+            nextStatusChange = "Opens Sunday at 10:00 AM";
+          } else {
+            nextStatusChange = "Opens tomorrow at 10:00 AM";
+          }
+        }
+      }
+      
+      const statusBadge = document.getElementById("clinic-status-badge");
+      const statusText = document.getElementById("clinic-status-text");
+      if (statusBadge && statusText) {
+        if (isOpen) {
+          statusBadge.className = "status-dot status-open";
+          statusText.innerHTML = `<strong>Open Now</strong> • ${nextStatusChange} (IST)`;
+        } else {
+          statusBadge.className = "status-dot status-closed";
+          statusText.innerHTML = `<strong>Closed</strong> • ${nextStatusChange} (IST)`;
+        }
+      }
+    }
+
+    // Initialize clinic status calculation immediately
+    updateClinicStatus();
+    // Refresh status indicator every 60 seconds
+    setInterval(updateClinicStatus, 60000);
+
+    // 2. ACTIVE NAVIGATION STATE HIGHLIGHTER (ON SCROLL)
+    const sections = document.querySelectorAll("main section");
+    const navLinks = document.querySelectorAll(".nav-link");
+
+    function highlightNavigation() {
+      let currentSectionId = "hero";
+      const scrollPosition = window.scrollY + 200; // Offset for trigger accuracy
+
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.offsetHeight;
+        if (scrollPosition >= sectionTop && scrollPosition < (sectionTop + sectionHeight)) {
+          currentSectionId = section.getAttribute("id");
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove("active");
+        if (link.getAttribute("data-section") === currentSectionId) {
+          link.classList.add("active");
+        }
+      });
+    }
+
+    window.addEventListener("scroll", highlightNavigation);
+
+    // 3. INTERSECTION OBSERVER FOR SCROLL REVEALS
+    const revealItems = document.querySelectorAll(".reveal-item");
+    
+    // Set up observer for reveal transitions
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("revealed");
+          observer.unobserve(entry.target); // Stop tracking after revealing once
+        }
+      });
+    }, {
+      threshold: 0.15, // Trigger when 15% of the element is visible
+      rootMargin: "0px 0px -50px 0px"
+    });
+
+    revealItems.forEach(item => {
+      // Add standard class and initiate observer
+      item.classList.add("reveal-item");
+      revealObserver.observe(item);
+    });
+
+    // 4. STATS COUNTER ANIMATION WITH PREFERS-REDUCED-MOTION CHECK
+    const statsSection = document.getElementById("metrics");
+    const metricValues = document.querySelectorAll(".metric-value");
+    let countersStarted = false;
+
+    function startCounters() {
+      // Respect user motion preferences
+      const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      
+      metricValues.forEach(value => {
+        const target = parseFloat(value.getAttribute("data-target"));
+        const decimals = parseInt(value.getAttribute("data-decimals")) || 0;
+        const suffix = value.getAttribute("data-suffix") || "";
+        
+        if (prefersReducedMotion) {
+          // Instantly display target value
+          value.textContent = target.toLocaleString(undefined, {
+            minimumFractionDigits: decimals,
+            maximumFractionDigits: decimals
+          }) + suffix;
+          return;
+        }
+
+        let current = 0;
+        const duration = 1500; // Duration of animation in ms
+        const steps = 60;
+        const stepTime = duration / steps;
+        const increment = target / steps;
+        let stepCount = 0;
+
+        const counterInterval = setInterval(() => {
+          current += increment;
+          stepCount++;
+          
+          if (stepCount >= steps) {
+            clearInterval(counterInterval);
+            value.textContent = target.toLocaleString(undefined, {
+              minimumFractionDigits: decimals,
+              maximumFractionDigits: decimals
+            }) + suffix;
+          } else {
+            value.textContent = current.toLocaleString(undefined, {
+              minimumFractionDigits: decimals,
+              maximumFractionDigits: decimals
+            }) + suffix;
+          }
+        }, stepTime);
+      });
+    }
+
+    // Observer to run counters when metrics are visible
+    const metricsObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !countersStarted) {
+          countersStarted = true;
+          startCounters();
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    if (statsSection) {
+      metricsObserver.observe(statsSection);
+    }
+
+    // 5. CONTACT FORM VALIDATION & SUCCESS SUBMIT
+    const appointmentForm = document.getElementById("appointment-form");
+    const formSuccessBox = document.getElementById("booking-success");
+
+    appointmentForm.addEventListener("submit", function(e) {
+      e.preventDefault();
+      
+      // Clean previous error marks
+      const errorSpans = document.querySelectorAll(".form-error");
+      errorSpans.forEach(span => span.style.display = "none");
+      
+      const formControls = document.querySelectorAll(".form-control");
+      formControls.forEach(control => control.style.borderColor = "var(--border-color)");
+
+      let isValid = true;
+
+      // Validate Name
+      const nameInput = document.getElementById("form-name");
+      if (!nameInput.value.trim()) {
+        document.getElementById("error-name").style.display = "block";
+        nameInput.style.borderColor = "#DC2626";
+        isValid = false;
+      }
+
+      // Validate Phone (Basic Indian format validation: 10 digits, optional country prefix)
+      const phoneInput = document.getElementById("form-phone");
+      const phoneVal = phoneInput.value.trim().replace(/[\s\-()]/g, ""); // Strip formatting characters
+      const phoneRegex = /^(?:\+91|91)?[6789]\d{9}$/;
+      if (!phoneRegex.test(phoneVal)) {
+        document.getElementById("error-phone").style.display = "block";
+        phoneInput.style.borderColor = "#DC2626";
+        isValid = false;
+      }
+
+      // Validate Service
+      const serviceSelect = document.getElementById("form-service");
+      if (!serviceSelect.value) {
+        document.getElementById("error-service").style.display = "block";
+        serviceSelect.style.borderColor = "#DC2626";
+        isValid = false;
+      }
+
+      if (isValid) {
+        // Hide form fields and display success card state
+        appointmentForm.style.display = "none";
+        formSuccessBox.style.display = "block";
+        
+        // Scroll success container smoothly into focus
+        formSuccessBox.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    });
+  </script>
+</body>
+</html>
